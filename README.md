@@ -14,10 +14,10 @@ GitHub is about more than code. It's a platform for software collaboration, and 
 
 In this course, you will:
 
-1. Add headers
-2. Add an image
+1. Add headings
+2. Make a list
 3. Add a code example
-4. Make a task list
+4. Add an image
 5. Merge your pull request
 
 ### How to start this course
